@@ -5,6 +5,7 @@ type ProductCardProps = {
   title: string;
   description: string;
   price: string;
+  image: string;
 };
 
 export default function ProductCard({
@@ -12,14 +13,15 @@ export default function ProductCard({
   title,
   description,
   price,
+  image,
 }: ProductCardProps) {
   return (
     <div className="overflow-hidden rounded-xl border border-gray-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl">
-<img
-  src="https://placehold.co/600x400"
-  alt={title}
-  className="h-52 w-full object-cover"
-/>
+      <img
+        src={image}
+        alt={title}
+        className="h-52 w-full object-cover"
+      />
       <div className="p-6">
         <p className="text-sm font-semibold text-indigo-600">
           {category}
@@ -38,12 +40,12 @@ export default function ProductCard({
             {price}
           </span>
 
- <Link
-  href="/products/ui-design-playbook"
-  className="rounded-lg bg-indigo-600 px-4 py-2 text-white transition hover:bg-indigo-700"
->
-  Buy Now
-</Link>
+          <Link
+            href="/products/ui-design-playbook"
+            className="rounded-lg bg-indigo-600 px-4 py-2 text-white transition hover:bg-indigo-700"
+          >
+            Buy Now
+          </Link>
         </div>
       </div>
     </div>
