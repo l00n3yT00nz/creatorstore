@@ -1,5 +1,3 @@
-import Link from "next/link";
-
 type ProductCardProps = {
   category: string;
   title: string;
@@ -24,6 +22,7 @@ export default function ProductCard({
         alt={title}
         className="h-52 w-full object-cover"
       />
+
       <div className="p-6">
         <p className="text-sm font-semibold text-indigo-600">
           {category}
@@ -42,7 +41,7 @@ export default function ProductCard({
             {price}
           </span>
 
-          
+          <a
             href={paypalLink}
             target="_blank"
             rel="noopener noreferrer"
