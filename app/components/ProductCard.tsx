@@ -6,6 +6,7 @@ type ProductCardProps = {
   description: string;
   price: string;
   image: string;
+  paypalLink: string;
 };
 
 export default function ProductCard({
@@ -14,6 +15,7 @@ export default function ProductCard({
   description,
   price,
   image,
+  paypalLink,
 }: ProductCardProps) {
   return (
     <div className="overflow-hidden rounded-xl border border-gray-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl">
@@ -40,12 +42,13 @@ export default function ProductCard({
             {price}
           </span>
 
-          <Link
-            href="/products/ui-design-playbook"
-            className="rounded-lg bg-indigo-600 px-4 py-2 text-white transition hover:bg-indigo-700"
-          >
-            Buy Now
-          </Link>
+           href={paypalLink}
+  target="_blank"
+  rel="noopener noreferrer"
+  className="rounded-lg bg-indigo-600 px-4 py-2 text-white transition hover:bg-indigo-700"
+>
+  Buy Now
+</a>
         </div>
       </div>
     </div>

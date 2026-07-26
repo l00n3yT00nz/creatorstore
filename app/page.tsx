@@ -60,13 +60,14 @@ export default async function Home() {
 
         <div className="grid gap-6 md:grid-cols-3">
           {products?.map((product) => (
-           <ProductCard
+          <ProductCard
   key={product.slug}
   category="Digital Product"
   title={product.title}
   description={product.description}
   price={`$${product.price}`}
   image={product.image}
+  paypalLink={product.paypal_link}
 />
           ))}
         </div>
