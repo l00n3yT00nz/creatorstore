@@ -42,13 +42,14 @@ export default function ProductCard({
             {price}
           </span>
 
-           href={paypalLink}
-  target="_blank"
-  rel="noopener noreferrer"
-  className="rounded-lg bg-indigo-600 px-4 py-2 text-white transition hover:bg-indigo-700"
->
-  Buy Now
-</a>
+          
+            href={paypalLink}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="rounded-lg bg-indigo-600 px-4 py-2 text-white transition hover:bg-indigo-700"
+          >
+            Buy Now
+          </a>
         </div>
       </div>
     </div>
